@@ -9,7 +9,7 @@
 </h1>
 
 <h3 align="center">
-  Backend Engineer • ML Research Engineer • LLM Orchestration • Content Creator • Lifelong Learner
+  Backend Engineer • Multi-Agent Systems • LLM Orchestration • Content Creator • Lifelong Learner
 </h3>
 
 
